@@ -662,3 +662,18 @@ a.news__item:hover .news__arrow { background: var(--c-orange); border-color: var
 /* SNS：XもInstagramと同じカードに */
 .sns { grid-template-columns: 1fr 1fr; max-width: 900px; }
 @media (max-width: 960px) { .sns { grid-template-columns: 1fr; } }
+
+/* =========================================================
+   動画（トップ：野菜絵の具アニメ）
+   ========================================================= */
+.movie { max-width: 900px; margin: 0 auto; }
+.movie__head .menu-kicker { margin-bottom: 4px; }
+.movie__h { margin: 0 0 6px !important; font-size: 26px !important; font-weight: 700 !important; }
+.movie__lead { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+.movie__frame { border-radius: var(--radius); overflow: hidden; background: #fff; border: 2px solid var(--line); aspect-ratio: 16 / 9; }
+.movie__video { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
+@media (max-width: 640px) {
+  .movie__h { font-size: 22px !important; }
+  .movie__lead { font-size: 14px; }
+  .movie__frame { border-radius: 12px; }
+}
