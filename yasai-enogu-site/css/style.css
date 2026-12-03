@@ -695,3 +695,5 @@ a.news__item:hover .news__arrow { background: var(--c-orange); border-color: var
 
 .page-intro { margin-top: 18px; }
 .page-intro .hl { white-space: nowrap; }
+/* タブレット幅：並んだ写真が同じ高さに引き伸ばされて切れないように */
+@media (min-width: 641px) and (max-width: 960px) { .row { align-items: flex-start; } }

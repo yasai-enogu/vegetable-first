@@ -97,6 +97,7 @@ window.ACTIVITIES = [
       { src: "images/farm-1107-1.webp", alt: "畑から掘り出した里芋（11/7）", tall: true },
       { src: "images/farm-1107-2.webp", alt: "収穫した里芋（11/7）", tall: true },
       { src: "images/farm-1107-3.webp", alt: "収穫した大根（11/7）", tall: true },
+      { src: "images/farm-1107-4.jpg", alt: "掘りたての里芋を手に（11/7）", tall: true },
     ]
   },
 ];
