@@ -666,32 +666,10 @@ a.news__item:hover .news__arrow { background: var(--c-orange); border-color: var
 /* =========================================================
    動画（トップ：野菜絵の具アニメ）
    ========================================================= */
-.movie-section { position: relative; }
-.movie { position: relative; max-width: 960px; margin: 0 auto; padding: 18px 10px 34px; }
-/* うしろに少し傾いた黄色いカード */
-.movie::before {
-  content: ""; position: absolute; inset: 0 0 18px; z-index: 0;
-  background: var(--c-yellow); opacity: 0.55; border-radius: 34px;
-  transform: rotate(-2deg);
-}
-.movie__frame {
-  position: relative; z-index: 1;
-  border-radius: 26px; overflow: hidden; background: #fff; aspect-ratio: 16 / 9;
-  box-shadow: 0 22px 44px -18px rgba(120, 70, 0, 0.35), 0 4px 10px rgba(120, 70, 0, 0.08);
-}
+.movie { max-width: 900px; margin: 0 auto; }
+.movie__frame { border-radius: var(--radius); overflow: hidden; background: #fff; aspect-ratio: 16 / 9; }
 .movie__video { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
-/* 下にサイトの4色ライン */
-.movie::after {
-  content: ""; position: absolute; left: 50%; bottom: 0; z-index: 1;
-  width: min(58%, 420px); height: 8px; border-radius: 8px; transform: translateX(-50%);
-  background: linear-gradient(90deg, var(--c-orange) 0 25%, var(--c-red) 25% 50%, var(--c-green) 50% 75%, var(--c-yellow) 75% 100%);
-}
-@media (max-width: 640px) {
-  .movie { padding: 12px 4px 26px; }
-  .movie::before { border-radius: 22px; transform: rotate(-2.5deg); inset: 0 0 14px; }
-  .movie__frame { border-radius: 16px; }
-  .movie::after { height: 6px; }
-}
+@media (max-width: 640px) { .movie__frame { border-radius: 12px; } }
 
 .page-intro { margin-top: 18px; }
 .page-intro .hl { white-space: nowrap; }
