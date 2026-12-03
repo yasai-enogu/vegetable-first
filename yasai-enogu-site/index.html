@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261203b">
+<link rel="stylesheet" href="css/style.css?v=20261203c">
 <link rel="stylesheet" href="css/veg-peek.css">
 </head>
 <body>
@@ -36,12 +36,13 @@
 </header>
 <main>
 <div class="hero"><div class="hero__halo" aria-hidden="true"></div><div class="hero__stage" role="img" aria-label="やさい絵のぐ"><img class="hero__base" src="images/hero/base.webp" alt="" draggable="false"><img class="hero__veg" src="images/hero/danmenninzin.webp" alt="" data-depth="0.6" style="left:5.616%;top:22.149%;width:17.36%;--i:0" draggable="false"><img class="hero__veg" src="images/hero/kaoninzin.webp" alt="" data-depth="1.0" style="left:0.0%;top:35.519%;width:27.908%;--i:1" draggable="false"><img class="hero__veg" src="images/hero/danmenkomatuna.webp" alt="" data-depth="0.6" style="left:3.649%;top:72.263%;width:26.881%;--i:2" draggable="false"><img class="hero__veg" src="images/hero/kaokomatuna.webp" alt="" data-depth="1.0" style="left:21.75%;top:62.229%;width:32.925%;--i:3" draggable="false"><img class="hero__veg" src="images/hero/kaopapurika.webp" alt="" data-depth="1.0" style="left:50.0%;top:61.288%;width:26.995%;--i:4" draggable="false"><img class="hero__veg" src="images/hero/danmenpapurika.webp" alt="" data-depth="0.6" style="left:71.636%;top:76.967%;width:22.691%;--i:5" draggable="false"><img class="hero__veg" src="images/hero/kaotoumorokosi.webp" alt="" data-depth="1.0" style="left:68.9%;top:33.751%;width:30.416%;--i:6" draggable="false"><img class="hero__veg" src="images/hero/danmenpi-man.webp" alt="" data-depth="0.6" style="left:74.002%;top:13.769%;width:25.998%;--i:7" draggable="false"><img class="hero__veg" src="images/hero/kaopi-man.webp" alt="" data-depth="1.0" style="left:56.756%;top:0.0%;width:24.629%;--i:8" draggable="false"><img class="hero__veg" src="images/hero/danmentamanegi.webp" alt="" data-depth="0.6" style="left:39.054%;top:0.713%;width:19.413%;--i:9" draggable="false"><img class="hero__veg" src="images/hero/kaotamanegi.webp" alt="" data-depth="1.0" style="left:13.227%;top:1.454%;width:30.644%;--i:10" draggable="false"></div></div>
-<section class="section movie-section" id="movie">
+<section class="section movie-section" id="movie" data-peek-area>
 <div class="container">
 <div class="movie">
 <div class="movie__frame"><video class="movie__video" aria-label="野菜絵の具アニメ" controls playsinline preload="none" poster="images/anime-poster.jpg"><source src="video/yasai-anime.mp4" type="video/mp4">お使いのブラウザでは動画を再生できません。</video></div>
 </div>
 </div>
+  <div class="veg-peek" data-side="right" style="top: -70px; --size: clamp(120px, 20vw, 250px)" data-enter="images/veg/carrot-smile.webp" data-idle="images/veg/carrot-smile.webp" data-poke="images/veg/carrot-happy.webp" aria-hidden="true"><div class="veg-peek__body"><img src="images/veg/carrot-smile.webp" alt=""></div></div>
 </section>
 <section class="section news-section">
 <div class="container">
@@ -76,7 +77,7 @@
     <p class="copy">© 2026 ベジタブルファースト / 野菜絵の具</p>
   </div>
 </footer>
-<script src="data/news.js?v=20261203b"></script>
+<script src="data/news.js?v=20261203c"></script>
 <script src="js/content.js"></script>
 <script src="js/veg-peek.js"></script>
 <script src="js/main.js"></script>
