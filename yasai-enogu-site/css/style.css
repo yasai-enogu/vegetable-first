@@ -692,3 +692,6 @@ a.news__item:hover .news__arrow { background: var(--c-orange); border-color: var
   .movie__frame { border-radius: 16px; }
   .movie::after { height: 6px; }
 }
+
+.page-intro { margin-top: 18px; }
+.page-intro .hl { white-space: nowrap; }
