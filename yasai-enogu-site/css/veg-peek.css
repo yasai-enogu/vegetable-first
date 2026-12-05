@@ -93,3 +93,6 @@ html, body { overflow-x: clip; } /* 画面外に隠れている野菜で横ス�
   100% { transform: scale(1, 1); }
 }
 @media (prefers-reduced-motion: reduce) { .veg-peek.is-react .veg-peek__body { animation: none; } }
+
+/* 左から出る顔つきトマトは顔が画像の左寄りなので、多めに出す */
+.veg-peek[data-side="left"][data-enter*="tomato-"]:not([data-enter*="cut"]) { --show: 0.82; }
